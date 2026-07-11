@@ -1,0 +1,101 @@
+[gd_scene format=4 uid="uid://cs8ab0l4isk8f"]
+
+[ext_resource type="PackedScene" uid="uid://c0wl3gdljxwxr" path="res://actors/player.tscn" id="1_5tlkq"]
+[ext_resource type="Texture2D" uid="uid://cmt3ulbx5bgyl" path="res://assets/grass.png" id="2_e6be4"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_goo0k"]
+texture = ExtResource("2_e6be4")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+0:0/0/terrains_peering_bit/right_side = 0
+0:0/0/terrains_peering_bit/bottom_right_corner = 0
+0:0/0/terrains_peering_bit/bottom_side = 0
+1:0/0 = 0
+1:0/0/terrain_set = 0
+1:0/0/terrain = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+1:0/0/terrains_peering_bit/right_side = 0
+1:0/0/terrains_peering_bit/bottom_right_corner = 0
+1:0/0/terrains_peering_bit/bottom_side = 0
+1:0/0/terrains_peering_bit/bottom_left_corner = 0
+1:0/0/terrains_peering_bit/left_side = 0
+2:0/0 = 0
+2:0/0/terrain_set = 0
+2:0/0/terrain = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+2:0/0/terrains_peering_bit/bottom_side = 0
+2:0/0/terrains_peering_bit/bottom_left_corner = 0
+2:0/0/terrains_peering_bit/left_side = 0
+3:0/0 = 0
+3:0/0/terrain_set = 0
+3:0/0/terrain = 0
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+3:0/0/terrains_peering_bit/right_side = 0
+3:0/0/terrains_peering_bit/bottom_right_corner = 0
+3:0/0/terrains_peering_bit/bottom_side = 0
+3:0/0/terrains_peering_bit/top_side = 0
+3:0/0/terrains_peering_bit/top_right_corner = 0
+4:0/0 = 0
+4:0/0/terrain_set = 0
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+4:0/0/terrains_peering_bit/right_side = 0
+4:0/0/terrains_peering_bit/bottom_right_corner = 0
+4:0/0/terrains_peering_bit/bottom_side = 0
+4:0/0/terrains_peering_bit/bottom_left_corner = 0
+4:0/0/terrains_peering_bit/left_side = 0
+4:0/0/terrains_peering_bit/top_left_corner = 0
+4:0/0/terrains_peering_bit/top_side = 0
+4:0/0/terrains_peering_bit/top_right_corner = 0
+5:0/0 = 0
+5:0/0/terrain_set = 0
+5:0/0/terrain = 0
+5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+5:0/0/terrains_peering_bit/bottom_side = 0
+5:0/0/terrains_peering_bit/bottom_left_corner = 0
+5:0/0/terrains_peering_bit/left_side = 0
+5:0/0/terrains_peering_bit/top_left_corner = 0
+5:0/0/terrains_peering_bit/top_side = 0
+6:0/0 = 0
+6:0/0/terrain_set = 0
+6:0/0/terrain = 0
+6:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+6:0/0/terrains_peering_bit/right_side = 0
+6:0/0/terrains_peering_bit/top_side = 0
+6:0/0/terrains_peering_bit/top_right_corner = 0
+7:0/0 = 0
+7:0/0/terrain_set = 0
+7:0/0/terrain = 0
+7:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+7:0/0/terrains_peering_bit/right_side = 0
+7:0/0/terrains_peering_bit/left_side = 0
+7:0/0/terrains_peering_bit/top_left_corner = 0
+7:0/0/terrains_peering_bit/top_side = 0
+7:0/0/terrains_peering_bit/top_right_corner = 0
+0:1/0 = 0
+0:1/0/terrain_set = 0
+0:1/0/terrain = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-32, -32, 32, -32, 32, 32, -32, 32)
+0:1/0/terrains_peering_bit/left_side = 0
+0:1/0/terrains_peering_bit/top_left_corner = 0
+0:1/0/terrains_peering_bit/top_side = 0
+
+[sub_resource type="TileSet" id="TileSet_71aui"]
+tile_size = Vector2i(64, 64)
+physics_layer_0/collision_layer = 1
+terrain_set_0/mode = 0
+terrain_set_0/terrain_0/name = "Grass"
+terrain_set_0/terrain_0/color = Color(0.5, 0.34375, 0.25, 1)
+sources/59 = SubResource("TileSetAtlasSource_goo0k")
+tile_proxies/coords_level = [[28, Vector2i(0, 0)], [37, Vector2i(0, 0)], [28, Vector2i(0, 1)], [37, Vector2i(0, 1)], [28, Vector2i(0, 2)], [37, Vector2i(0, 2)], [28, Vector2i(0, 3)], [37, Vector2i(0, 3)], [28, Vector2i(1, 0)], [37, Vector2i(1, 0)], [28, Vector2i(1, 1)], [37, Vector2i(1, 1)], [28, Vector2i(1, 2)], [37, Vector2i(1, 2)], [28, Vector2i(1, 3)], [37, Vector2i(1, 3)], [28, Vector2i(2, 0)], [37, Vector2i(2, 0)], [28, Vector2i(2, 1)], [37, Vector2i(2, 1)], [28, Vector2i(2, 2)], [37, Vector2i(2, 2)], [28, Vector2i(2, 3)], [37, Vector2i(2, 3)], [28, Vector2i(3, 0)], [37, Vector2i(3, 0)], [28, Vector2i(3, 1)], [37, Vector2i(3, 1)], [28, Vector2i(3, 2)], [37, Vector2i(3, 2)], [28, Vector2i(3, 3)], [37, Vector2i(3, 3)], [29, Vector2i(0, 0)], [37, Vector2i(4, 0)], [29, Vector2i(0, 1)], [37, Vector2i(4, 1)], [29, Vector2i(0, 2)], [37, Vector2i(4, 2)], [29, Vector2i(0, 3)], [37, Vector2i(4, 3)], [29, Vector2i(1, 0)], [37, Vector2i(5, 0)], [29, Vector2i(1, 1)], [37, Vector2i(5, 1)], [29, Vector2i(1, 2)], [37, Vector2i(5, 2)], [29, Vector2i(1, 3)], [37, Vector2i(5, 3)], [29, Vector2i(2, 0)], [37, Vector2i(6, 0)], [29, Vector2i(2, 1)], [37, Vector2i(6, 1)], [29, Vector2i(2, 2)], [37, Vector2i(6, 2)], [29, Vector2i(2, 3)], [37, Vector2i(6, 3)], [29, Vector2i(3, 0)], [37, Vector2i(7, 0)], [29, Vector2i(3, 1)], [37, Vector2i(7, 1)], [29, Vector2i(3, 2)], [37, Vector2i(7, 2)], [29, Vector2i(3, 3)], [37, Vector2i(7, 3)], [30, Vector2i(0, 0)], [37, Vector2i(8, 0)], [30, Vector2i(0, 1)], [37, Vector2i(8, 1)], [30, Vector2i(0, 2)], [37, Vector2i(8, 2)], [30, Vector2i(0, 3)], [37, Vector2i(8, 3)], [30, Vector2i(1, 0)], [37, Vector2i(9, 0)], [30, Vector2i(1, 1)], [37, Vector2i(9, 1)], [30, Vector2i(1, 2)], [37, Vector2i(9, 2)], [30, Vector2i(1, 3)], [37, Vector2i(9, 3)], [30, Vector2i(2, 0)], [37, Vector2i(10, 0)], [30, Vector2i(2, 1)], [37, Vector2i(10, 1)], [30, Vector2i(2, 2)], [37, Vector2i(10, 2)], [30, Vector2i(2, 3)], [37, Vector2i(10, 3)], [30, Vector2i(3, 0)], [37, Vector2i(11, 0)], [30, Vector2i(3, 1)], [37, Vector2i(11, 1)], [30, Vector2i(3, 2)], [37, Vector2i(11, 2)], [30, Vector2i(3, 3)], [37, Vector2i(11, 3)], [31, Vector2i(0, 0)], [37, Vector2i(12, 0)], [31, Vector2i(0, 1)], [37, Vector2i(12, 1)], [31, Vector2i(0, 2)], [37, Vector2i(12, 2)], [31, Vector2i(0, 3)], [37, Vector2i(12, 3)], [31, Vector2i(1, 0)], [37, Vector2i(13, 0)], [31, Vector2i(1, 1)], [37, Vector2i(13, 1)], [31, Vector2i(1, 2)], [37, Vector2i(13, 2)], [31, Vector2i(1, 3)], [37, Vector2i(13, 3)], [31, Vector2i(2, 0)], [37, Vector2i(14, 0)], [31, Vector2i(2, 1)], [37, Vector2i(14, 1)], [31, Vector2i(2, 2)], [37, Vector2i(14, 2)], [31, Vector2i(2, 3)], [37, Vector2i(14, 3)], [31, Vector2i(3, 0)], [37, Vector2i(15, 0)], [31, Vector2i(3, 1)], [37, Vector2i(15, 1)], [31, Vector2i(3, 2)], [37, Vector2i(15, 2)], [31, Vector2i(3, 3)], [37, Vector2i(15, 3)], [32, Vector2i(0, 0)], [37, Vector2i(16, 0)], [32, Vector2i(0, 1)], [37, Vector2i(16, 1)], [32, Vector2i(0, 2)], [37, Vector2i(16, 2)], [32, Vector2i(0, 3)], [37, Vector2i(16, 3)], [32, Vector2i(1, 0)], [37, Vector2i(17, 0)], [32, Vector2i(1, 1)], [37, Vector2i(17, 1)], [32, Vector2i(1, 2)], [37, Vector2i(17, 2)], [32, Vector2i(1, 3)], [37, Vector2i(17, 3)], [32, Vector2i(2, 0)], [37, Vector2i(18, 0)], [32, Vector2i(2, 1)], [37, Vector2i(18, 1)], [32, Vector2i(2, 2)], [37, Vector2i(18, 2)], [32, Vector2i(2, 3)], [37, Vector2i(18, 3)], [32, Vector2i(3, 0)], [37, Vector2i(19, 0)], [32, Vector2i(3, 1)], [37, Vector2i(19, 1)], [32, Vector2i(3, 2)], [37, Vector2i(19, 2)], [32, Vector2i(3, 3)], [37, Vector2i(19, 3)], [33, Vector2i(0, 0)], [37, Vector2i(20, 0)], [33, Vector2i(0, 1)], [37, Vector2i(20, 1)], [33, Vector2i(0, 2)], [37, Vector2i(20, 2)], [33, Vector2i(0, 3)], [37, Vector2i(20, 3)], [33, Vector2i(1, 0)], [37, Vector2i(21, 0)], [33, Vector2i(1, 1)], [37, Vector2i(21, 1)], [33, Vector2i(1, 2)], [37, Vector2i(21, 2)], [33, Vector2i(1, 3)], [37, Vector2i(21, 3)], [33, Vector2i(2, 0)], [37, Vector2i(22, 0)], [33, Vector2i(2, 1)], [37, Vector2i(22, 1)], [33, Vector2i(2, 2)], [37, Vector2i(22, 2)], [33, Vector2i(2, 3)], [37, Vector2i(22, 3)], [33, Vector2i(3, 0)], [37, Vector2i(23, 0)], [33, Vector2i(3, 1)], [37, Vector2i(23, 1)], [33, Vector2i(3, 2)], [37, Vector2i(23, 2)], [33, Vector2i(3, 3)], [37, Vector2i(23, 3)], [34, Vector2i(0, 0)], [37, Vector2i(24, 0)], [34, Vector2i(0, 1)], [37, Vector2i(24, 1)], [34, Vector2i(0, 2)], [37, Vector2i(24, 2)], [34, Vector2i(0, 3)], [37, Vector2i(24, 3)], [34, Vector2i(1, 0)], [37, Vector2i(25, 0)], [34, Vector2i(1, 1)], [37, Vector2i(25, 1)], [34, Vector2i(1, 2)], [37, Vector2i(25, 2)], [34, Vector2i(1, 3)], [37, Vector2i(25, 3)], [34, Vector2i(2, 0)], [37, Vector2i(26, 0)], [34, Vector2i(2, 1)], [37, Vector2i(26, 1)], [34, Vector2i(2, 2)], [37, Vector2i(26, 2)], [34, Vector2i(2, 3)], [37, Vector2i(26, 3)], [34, Vector2i(3, 0)], [37, Vector2i(27, 0)], [34, Vector2i(3, 1)], [37, Vector2i(27, 1)], [34, Vector2i(3, 2)], [37, Vector2i(27, 2)], [34, Vector2i(3, 3)], [37, Vector2i(27, 3)], [35, Vector2i(0, 0)], [37, Vector2i(28, 0)], [35, Vector2i(0, 1)], [37, Vector2i(28, 1)], [35, Vector2i(0, 2)], [37, Vector2i(28, 2)], [35, Vector2i(0, 3)], [37, Vector2i(28, 3)], [35, Vector2i(1, 0)], [37, Vector2i(29, 0)], [35, Vector2i(1, 1)], [37, Vector2i(29, 1)], [35, Vector2i(1, 2)], [37, Vector2i(29, 2)], [35, Vector2i(1, 3)], [37, Vector2i(29, 3)], [35, Vector2i(2, 0)], [37, Vector2i(30, 0)], [35, Vector2i(2, 1)], [37, Vector2i(30, 1)], [35, Vector2i(2, 2)], [37, Vector2i(30, 2)], [35, Vector2i(2, 3)], [37, Vector2i(30, 3)], [35, Vector2i(3, 0)], [37, Vector2i(31, 0)], [35, Vector2i(3, 1)], [37, Vector2i(31, 1)], [35, Vector2i(3, 2)], [37, Vector2i(31, 2)], [35, Vector2i(3, 3)], [37, Vector2i(31, 3)], [36, Vector2i(0, 0)], [37, Vector2i(0, 4)], [36, Vector2i(0, 1)], [37, Vector2i(0, 5)], [36, Vector2i(0, 2)], [37, Vector2i(0, 6)], [36, Vector2i(0, 3)], [37, Vector2i(0, 7)], [36, Vector2i(1, 0)], [37, Vector2i(1, 4)], [36, Vector2i(1, 1)], [37, Vector2i(1, 5)], [36, Vector2i(1, 2)], [37, Vector2i(1, 6)], [36, Vector2i(1, 3)], [37, Vector2i(1, 7)], [36, Vector2i(2, 0)], [37, Vector2i(2, 4)], [36, Vector2i(2, 1)], [37, Vector2i(2, 5)], [36, Vector2i(2, 2)], [37, Vector2i(2, 6)], [36, Vector2i(2, 3)], [37, Vector2i(2, 7)], [36, Vector2i(3, 0)], [37, Vector2i(3, 4)], [36, Vector2i(3, 1)], [37, Vector2i(3, 5)], [36, Vector2i(3, 2)], [37, Vector2i(3, 6)], [36, Vector2i(3, 3)], [37, Vector2i(3, 7)], [49, Vector2i(0, 0)], [58, Vector2i(0, 0)], [49, Vector2i(0, 1)], [58, Vector2i(0, 1)], [49, Vector2i(0, 2)], [58, Vector2i(0, 2)], [49, Vector2i(0, 3)], [58, Vector2i(0, 3)], [49, Vector2i(1, 0)], [58, Vector2i(1, 0)], [49, Vector2i(1, 1)], [58, Vector2i(1, 1)], [49, Vector2i(1, 2)], [58, Vector2i(1, 2)], [49, Vector2i(1, 3)], [58, Vector2i(1, 3)], [49, Vector2i(2, 0)], [58, Vector2i(2, 0)], [49, Vector2i(2, 1)], [58, Vector2i(2, 1)], [49, Vector2i(2, 2)], [58, Vector2i(2, 2)], [49, Vector2i(2, 3)], [58, Vector2i(2, 3)], [49, Vector2i(3, 0)], [58, Vector2i(3, 0)], [49, Vector2i(3, 1)], [58, Vector2i(3, 1)], [49, Vector2i(3, 2)], [58, Vector2i(3, 2)], [49, Vector2i(3, 3)], [58, Vector2i(3, 3)], [50, Vector2i(0, 0)], [58, Vector2i(4, 0)], [50, Vector2i(0, 1)], [58, Vector2i(4, 1)], [50, Vector2i(0, 2)], [58, Vector2i(4, 2)], [50, Vector2i(0, 3)], [58, Vector2i(4, 3)], [50, Vector2i(1, 0)], [58, Vector2i(5, 0)], [50, Vector2i(1, 1)], [58, Vector2i(5, 1)], [50, Vector2i(1, 2)], [58, Vector2i(5, 2)], [50, Vector2i(1, 3)], [58, Vector2i(5, 3)], [50, Vector2i(2, 0)], [58, Vector2i(6, 0)], [50, Vector2i(2, 1)], [58, Vector2i(6, 1)], [50, Vector2i(2, 2)], [58, Vector2i(6, 2)], [50, Vector2i(2, 3)], [58, Vector2i(6, 3)], [50, Vector2i(3, 0)], [58, Vector2i(7, 0)], [50, Vector2i(3, 1)], [58, Vector2i(7, 1)], [50, Vector2i(3, 2)], [58, Vector2i(7, 2)], [50, Vector2i(3, 3)], [58, Vector2i(7, 3)], [51, Vector2i(0, 0)], [58, Vector2i(8, 0)], [51, Vector2i(0, 1)], [58, Vector2i(8, 1)], [51, Vector2i(0, 2)], [58, Vector2i(8, 2)], [51, Vector2i(0, 3)], [58, Vector2i(8, 3)], [51, Vector2i(1, 0)], [58, Vector2i(9, 0)], [51, Vector2i(1, 1)], [58, Vector2i(9, 1)], [51, Vector2i(1, 2)], [58, Vector2i(9, 2)], [51, Vector2i(1, 3)], [58, Vector2i(9, 3)], [51, Vector2i(2, 0)], [58, Vector2i(10, 0)], [51, Vector2i(2, 1)], [58, Vector2i(10, 1)], [51, Vector2i(2, 2)], [58, Vector2i(10, 2)], [51, Vector2i(2, 3)], [58, Vector2i(10, 3)], [51, Vector2i(3, 0)], [58, Vector2i(11, 0)], [51, Vector2i(3, 1)], [58, Vector2i(11, 1)], [51, Vector2i(3, 2)], [58, Vector2i(11, 2)], [51, Vector2i(3, 3)], [58, Vector2i(11, 3)], [52, Vector2i(0, 0)], [58, Vector2i(12, 0)], [52, Vector2i(0, 1)], [58, Vector2i(12, 1)], [52, Vector2i(0, 2)], [58, Vector2i(12, 2)], [52, Vector2i(0, 3)], [58, Vector2i(12, 3)], [52, Vector2i(1, 0)], [58, Vector2i(13, 0)], [52, Vector2i(1, 1)], [58, Vector2i(13, 1)], [52, Vector2i(1, 2)], [58, Vector2i(13, 2)], [52, Vector2i(1, 3)], [58, Vector2i(13, 3)], [52, Vector2i(2, 0)], [58, Vector2i(14, 0)], [52, Vector2i(2, 1)], [58, Vector2i(14, 1)], [52, Vector2i(2, 2)], [58, Vector2i(14, 2)], [52, Vector2i(2, 3)], [58, Vector2i(14, 3)], [52, Vector2i(3, 0)], [58, Vector2i(15, 0)], [52, Vector2i(3, 1)], [58, Vector2i(15, 1)], [52, Vector2i(3, 2)], [58, Vector2i(15, 2)], [52, Vector2i(3, 3)], [58, Vector2i(15, 3)], [53, Vector2i(0, 0)], [58, Vector2i(16, 0)], [53, Vector2i(0, 1)], [58, Vector2i(16, 1)], [53, Vector2i(0, 2)], [58, Vector2i(16, 2)], [53, Vector2i(0, 3)], [58, Vector2i(16, 3)], [53, Vector2i(1, 0)], [58, Vector2i(17, 0)], [53, Vector2i(1, 1)], [58, Vector2i(17, 1)], [53, Vector2i(1, 2)], [58, Vector2i(17, 2)], [53, Vector2i(1, 3)], [58, Vector2i(17, 3)], [53, Vector2i(2, 0)], [58, Vector2i(18, 0)], [53, Vector2i(2, 1)], [58, Vector2i(18, 1)], [53, Vector2i(2, 2)], [58, Vector2i(18, 2)], [53, Vector2i(2, 3)], [58, Vector2i(18, 3)], [53, Vector2i(3, 0)], [58, Vector2i(19, 0)], [53, Vector2i(3, 1)], [58, Vector2i(19, 1)], [53, Vector2i(3, 2)], [58, Vector2i(19, 2)], [53, Vector2i(3, 3)], [58, Vector2i(19, 3)], [54, Vector2i(0, 0)], [58, Vector2i(20, 0)], [54, Vector2i(0, 1)], [58, Vector2i(20, 1)], [54, Vector2i(0, 2)], [58, Vector2i(20, 2)], [54, Vector2i(0, 3)], [58, Vector2i(20, 3)], [54, Vector2i(1, 0)], [58, Vector2i(21, 0)], [54, Vector2i(1, 1)], [58, Vector2i(21, 1)], [54, Vector2i(1, 2)], [58, Vector2i(21, 2)], [54, Vector2i(1, 3)], [58, Vector2i(21, 3)], [54, Vector2i(2, 0)], [58, Vector2i(22, 0)], [54, Vector2i(2, 1)], [58, Vector2i(22, 1)], [54, Vector2i(2, 2)], [58, Vector2i(22, 2)], [54, Vector2i(2, 3)], [58, Vector2i(22, 3)], [54, Vector2i(3, 0)], [58, Vector2i(23, 0)], [54, Vector2i(3, 1)], [58, Vector2i(23, 1)], [54, Vector2i(3, 2)], [58, Vector2i(23, 2)], [54, Vector2i(3, 3)], [58, Vector2i(23, 3)], [55, Vector2i(0, 0)], [58, Vector2i(24, 0)], [55, Vector2i(0, 1)], [58, Vector2i(24, 1)], [55, Vector2i(0, 2)], [58, Vector2i(24, 2)], [55, Vector2i(0, 3)], [58, Vector2i(24, 3)], [55, Vector2i(1, 0)], [58, Vector2i(25, 0)], [55, Vector2i(1, 1)], [58, Vector2i(25, 1)], [55, Vector2i(1, 2)], [58, Vector2i(25, 2)], [55, Vector2i(1, 3)], [58, Vector2i(25, 3)], [55, Vector2i(2, 0)], [58, Vector2i(26, 0)], [55, Vector2i(2, 1)], [58, Vector2i(26, 1)], [55, Vector2i(2, 2)], [58, Vector2i(26, 2)], [55, Vector2i(2, 3)], [58, Vector2i(26, 3)], [55, Vector2i(3, 0)], [58, Vector2i(27, 0)], [55, Vector2i(3, 1)], [58, Vector2i(27, 1)], [55, Vector2i(3, 2)], [58, Vector2i(27, 2)], [55, Vector2i(3, 3)], [58, Vector2i(27, 3)], [56, Vector2i(0, 0)], [58, Vector2i(28, 0)], [56, Vector2i(0, 1)], [58, Vector2i(28, 1)], [56, Vector2i(0, 2)], [58, Vector2i(28, 2)], [56, Vector2i(0, 3)], [58, Vector2i(28, 3)], [56, Vector2i(1, 0)], [58, Vector2i(29, 0)], [56, Vector2i(1, 1)], [58, Vector2i(29, 1)], [56, Vector2i(1, 2)], [58, Vector2i(29, 2)], [56, Vector2i(1, 3)], [58, Vector2i(29, 3)], [56, Vector2i(2, 0)], [58, Vector2i(30, 0)], [56, Vector2i(2, 1)], [58, Vector2i(30, 1)], [56, Vector2i(2, 2)], [58, Vector2i(30, 2)], [56, Vector2i(2, 3)], [58, Vector2i(30, 3)], [56, Vector2i(3, 0)], [58, Vector2i(31, 0)], [56, Vector2i(3, 1)], [58, Vector2i(31, 1)], [56, Vector2i(3, 2)], [58, Vector2i(31, 2)], [56, Vector2i(3, 3)], [58, Vector2i(31, 3)], [57, Vector2i(0, 0)], [58, Vector2i(0, 4)], [57, Vector2i(0, 1)], [58, Vector2i(0, 5)], [57, Vector2i(0, 2)], [58, Vector2i(0, 6)], [57, Vector2i(0, 3)], [58, Vector2i(0, 7)], [57, Vector2i(1, 0)], [58, Vector2i(1, 4)], [57, Vector2i(1, 1)], [58, Vector2i(1, 5)], [57, Vector2i(1, 2)], [58, Vector2i(1, 6)], [57, Vector2i(1, 3)], [58, Vector2i(1, 7)], [57, Vector2i(2, 0)], [58, Vector2i(2, 4)], [57, Vector2i(2, 1)], [58, Vector2i(2, 5)], [57, Vector2i(2, 2)], [58, Vector2i(2, 6)], [57, Vector2i(2, 3)], [58, Vector2i(2, 7)], [57, Vector2i(3, 0)], [58, Vector2i(3, 4)], [57, Vector2i(3, 1)], [58, Vector2i(3, 5)], [57, Vector2i(3, 2)], [58, Vector2i(3, 6)], [57, Vector2i(3, 3)], [58, Vector2i(3, 7)]]
+
+[node name="Node2D" type="Node2D" unique_id=1991812524]
+
+[node name="Player" parent="." unique_id=532301315 instance=ExtResource("1_5tlkq")]
+position = Vector2(573, 162)
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1760716841]
+tile_map_data = PackedByteArray("AAAVAAwAOwAAAAEAAAAVAAsAOwAFAAAAAAAVAAoAOwACAAAAAAAUAAwAOwAHAAAAAAAUAAsAOwAEAAAAAAAUAAoAOwABAAAAAAATAAwAOwAHAAAAAAATAAsAOwAEAAAAAAATAAoAOwABAAAAAAASAAwAOwAHAAAAAAASAAsAOwAEAAAAAAASAAoAOwABAAAAAAARAAwAOwAHAAAAAAARAAsAOwAEAAAAAAARAAoAOwABAAAAAAAQAAwAOwAHAAAAAAAQAAsAOwAEAAAAAAAQAAoAOwABAAAAAAAPAAwAOwAHAAAAAAAPAAsAOwAEAAAAAAAPAAoAOwABAAAAAAAOAAwAOwAHAAAAAAAOAAsAOwAEAAAAAAAOAAoAOwABAAAAAAANAAwAOwAHAAAAAAANAAsAOwAEAAAAAAANAAoAOwABAAAAAAAMAAwAOwAHAAAAAAAMAAsAOwAEAAAAAAAMAAoAOwABAAAAAAALAAwAOwAHAAAAAAALAAsAOwAEAAAAAAALAAoAOwABAAAAAAAKAAwAOwAHAAAAAAAKAAsAOwAEAAAAAAAKAAoAOwABAAAAAAAJAAwAOwAHAAAAAAAJAAsAOwAEAAAAAAAJAAoAOwABAAAAAAAIAAwAOwAHAAAAAAAIAAsAOwAEAAAAAAAIAAoAOwABAAAAAAAHAAwAOwAHAAAAAAAHAAsAOwAEAAAAAAAHAAoAOwABAAAAAAAGAAwAOwAHAAAAAAAGAAsAOwAEAAAAAAAGAAoAOwABAAAAAAAFAAwAOwAHAAAAAAAFAAsAOwAEAAAAAAAFAAoAOwABAAAAAAAEAAwAOwAHAAAAAAAEAAsAOwAEAAAAAAAEAAoAOwABAAAAAAADAAwAOwAHAAAAAAADAAsAOwAEAAAAAAADAAoAOwABAAAAAAACAAwAOwAHAAAAAAACAAsAOwAEAAAAAAACAAoAOwABAAAAAAABAAwAOwAHAAAAAAABAAsAOwAEAAAAAAABAAoAOwABAAAAAAAAAAwAOwAGAAAAAAAAAAsAOwADAAAAAAAAAAoAOwAAAAAAAAAYAAwAOwAAAAEAAAAYAAsAOwAFAAAAAAAYAAoAOwAFAAAAAAAYAAkAOwACAAAAAAAXAAwAOwAHAAAAAAAXAAsAOwAEAAAAAAAXAAoAOwAEAAAAAAAXAAkAOwABAAAAAAAWAAwAOwAGAAAAAAAWAAsAOwADAAAAAAAWAAoAOwADAAAAAAAWAAkAOwAAAAAAAAAhAAwAOwAAAAEAAAAhAAsAOwAFAAAAAAAhAAoAOwAFAAAAAAAhAAkAOwAFAAAAAAAhAAgAOwACAAAAAAAgAAwAOwAHAAAAAAAgAAsAOwAEAAAAAAAgAAoAOwAEAAAAAAAgAAkAOwAEAAAAAAAgAAgAOwABAAAAAAAfAAwAOwAHAAAAAAAfAAsAOwAEAAAAAAAfAAoAOwAEAAAAAAAfAAkAOwAEAAAAAAAfAAgAOwABAAAAAAAeAAwAOwAHAAAAAAAeAAsAOwAEAAAAAAAeAAoAOwAEAAAAAAAeAAkAOwAEAAAAAAAeAAgAOwABAAAAAAAdAAwAOwAHAAAAAAAdAAsAOwAEAAAAAAAdAAoAOwAEAAAAAAAdAAkAOwAEAAAAAAAdAAgAOwABAAAAAAAcAAwAOwAHAAAAAAAcAAsAOwAEAAAAAAAcAAoAOwAEAAAAAAAcAAkAOwAEAAAAAAAcAAgAOwABAAAAAAAbAAwAOwAHAAAAAAAbAAsAOwAEAAAAAAAbAAoAOwAEAAAAAAAbAAkAOwAEAAAAAAAbAAgAOwABAAAAAAAaAAwAOwAHAAAAAAAaAAsAOwAEAAAAAAAaAAoAOwAEAAAAAAAaAAkAOwAEAAAAAAAaAAgAOwABAAAAAAAZAAwAOwAGAAAAAAAZAAsAOwADAAAAAAAZAAoAOwADAAAAAAAZAAkAOwADAAAAAAAZAAgAOwAAAAAAAAA=")
+tile_set = SubResource("TileSet_71aui")
